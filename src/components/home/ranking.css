@@ -1,0 +1,142 @@
+.ranking-section.creative {
+  position: relative;
+  padding: 100px 50px;
+  background: #f7f9fc; /* soft light background to contrast dark-blue theme */
+  overflow: hidden;
+}
+
+.ranking-container {
+  display: flex;
+  gap: 60px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.ranking-text {
+  width: 50%;
+}
+
+.ranking-text h2 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+  color: #133357; /* main theme color */
+}
+
+.ranking-text p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 40px;
+  color: #333;
+}
+
+.stats-wrapper {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.stat-card {
+  background: #ffffff;
+  box-shadow: 0 8px 25px rgba(19, 51, 87, 0.1);
+  border-radius: 15px;
+  padding: 25px 20px;
+  flex: 1 1 140px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  cursor: default;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(19, 51, 87, 0.2);
+  border-color: #0f294f; /* darker variant for hover */
+}
+
+.stat-card h3 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #133357; /* main theme color */
+  margin-bottom: 5px;
+}
+
+.stat-card p {
+  font-size: 1rem;
+  color: #133357;
+}
+
+/* Awards */
+.awards-wrapper {
+  width: 40%;
+  height: 400px; /* or any height you want for the slider */
+}
+
+.award-card {
+  border-radius: 15px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(178, 127, 56, 0);
+  /* box-shadow: 0 8px 25px rgba(19, 51, 87, 0.1); */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.award-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* preserves image ratio without cropping */
+}
+
+.award-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 15px 30px rgba(19, 51, 87, 0.2);
+}
+
+/* Floating shapes */
+.floating-shape {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.08;
+  animation: float 6s infinite ease-in-out alternate;
+}
+
+.shape1 {
+  width: 200px;
+  height: 200px;
+  background: #133357;
+  top: 20%;
+  left: -50px;
+}
+
+.shape2 {
+  width: 150px;
+  height: 150px;
+  background: #0f294f;
+  bottom: 10%;
+  right: -50px;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0px) translateX(0px);
+  }
+  50% {
+    transform: translateY(-20px) translateX(10px);
+  }
+  100% {
+    transform: translateY(0px) translateX(0px);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .ranking-container {
+    flex-direction: column;
+  }
+  .stats-wrapper {
+    justify-content: space-around;
+  }
+}

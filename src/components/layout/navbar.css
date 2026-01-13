@@ -1,0 +1,305 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #111;
+  z-index: 10000;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+.header hr {
+  margin: 20px 0px;
+}
+
+.marquee-bar {
+  /* height: 50px; */
+  /* background: #b27f38; */
+  background: linear-gradient(135deg, #f7f9ff, #eef3ff);
+  /* color: white; */
+  color: rgb(26, 70, 117);
+  padding: 0px 16px;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  align-items: center;
+}
+.marquee-bar img {
+  width: 80px;
+  margin-right: 12px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 24px;
+  background: linear-gradient(135deg, #1a4675, #112d4e);
+  color: white;
+}
+
+.menu-btn {
+  border: none;
+  /*background: #fff;
+  */
+  color: #ffffff;
+  padding: 9px 16px;
+  border-radius: 9px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.25s ease;
+  background-color: transparent;
+  font-size: 18px;
+}
+/* .menu-btn:hover{
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(255,255,255,0.3);
+} */
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.logo img {
+  height: 48px;
+  object-fit: contain;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.3s ease;
+  z-index: 9;
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 340px;
+  height: 100vh;
+  background: #ffffff;
+  border-right: 1px solid #eee;
+  transform: translateX(-340px);
+  z-index: 9999;
+  padding: 20px 22px;
+  overflow-y: auto;
+  border-radius: 0 20px 20px 0;
+}
+
+.sidebar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 8px;
+}
+.sidebar-header button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  color: rgb(26, 70, 117);
+}
+
+.sidebar-menu li {
+  list-style: none;
+  margin-bottom: 10px;
+}
+
+.sidebar-menu li a {
+  text-decoration: none;
+  color: rgb(26, 70, 117);
+}
+.parent-link {
+  font-weight: 500;
+  border-radius: 10px;
+  cursor: pointer;
+  display: block;
+  transition: 0.25s ease;
+  color: rgb(26, 70, 117);
+}
+strong {
+  color: rgb(5, 60, 119);
+}
+.parent-link:hover {
+  background: #f3f6ff;
+  color: #1a4675;
+}
+
+.dropdown-list {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  padding-left: 12px;
+  transition: max-height 0.3s ease, opacity 0.3s ease, padding-top 0.3s ease;
+}
+
+.dropdown-list li {
+  margin: 7px 0;
+}
+
+.dropdown-list a {
+  color: #333;
+  text-decoration: none;
+  font-size: 15px;
+  transition: 0.2s ease;
+}
+.dropdown-list a:hover {
+  color: #1a4675;
+  text-decoration: underline;
+}
+
+.helpline-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #fdfdfd;
+  padding: 12px;
+  border-radius: 14px;
+  margin-top: 16px;
+  border: 1px solid #d6e4ff;
+  color: #1a4675;
+}
+
+.helpline-box img {
+  height: 28px;
+}
+.social-icons {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+  padding-left: 50px;
+}
+
+.social-icons a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1a4675;
+  color: white;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  font-size: 16px;
+  transition: 0.3s ease;
+  margin-top: -15px;
+}
+
+.social-icons a:hover {
+  background: #b27f38;
+  transform: translateY(-2px);
+}
+
+/* ===========================
+   RESPONSIVE STYLES
+=========================== */
+
+/* Large tablets and below */
+@media (max-width: 1024px) {
+  .topbar {
+    padding: 10px 16px;
+  }
+
+  .logo img {
+    height: 40px;
+  }
+
+  .menu-btn {
+    font-size: 16px;
+    padding: 7px 14px;
+  }
+
+  .sidebar {
+    width: 300px;
+    transform: translateX(-300px);
+  }
+}
+
+/* Tablets & big mobile */
+@media (max-width: 768px) {
+  .topbar {
+    flex-direction: row;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .marquee-bar {
+    font-size: 12px;
+  }
+
+  .sidebar {
+    width: 260px;
+    transform: translateX(-260px);
+  }
+
+  .sidebar-header h3 {
+    font-size: 16px;
+  }
+
+  .sidebar-menu li a {
+    font-size: 14px;
+  }
+
+  .helpline-box {
+    font-size: 14px;
+  }
+
+  .social-icons {
+    justify-content: center;
+    padding-left: 0;
+  }
+
+  .social-icons a {
+    width: 32px;
+    height: 32px;
+    font-size: 14px;
+  }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+  .header {
+    box-shadow: none;
+  }
+
+  .topbar {
+    padding: 8px 10px;
+  }
+
+  .menu-btn {
+    font-size: 14px;
+  }
+
+  .logo img {
+    height: 34px;
+  }
+
+  .sidebar {
+    width: 90%;
+    max-width: 280px;
+    border-radius: 0 16px 16px 0;
+  }
+
+  .helpline-box {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .social-icons {
+    gap: 8px;
+  }
+
+  .social-icons a {
+    width: 30px;
+    height: 30px;
+    font-size: 13px;
+  }
+
+  .dropdown-list a {
+    font-size: 13px;
+  }
+}
+

@@ -1,0 +1,128 @@
+/* Outer section background */
+.alumni-outer-section {
+  padding: 80px 0;
+  background: linear-gradient(180deg, #ffffff, #f7f7f7);
+  
+}
+
+/* Container alignment */
+.alumni-section {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+/* Header */
+.alumni-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.alumni-header h2 {
+  font-size: 2.3rem;
+  line-height: 1.3;
+  margin-bottom: 10px;
+}
+
+.alumni-header h2 span {
+  color: #b27f38;
+  position: relative;
+}
+
+.alumni-header h2 span::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, #ffce83, #b27f38);
+  border-radius: 2px;
+}
+
+.alumni-header p {
+  color: #666;
+}
+
+/* Swiper Slides */
+.alumni-slide {
+  display: flex;
+  justify-content: center;
+}
+
+/* Alumni Card */
+.student-card {
+  /* margin: 100px 10px; */
+  width: 100%;
+  max-width: 240px;
+  background: white;
+  padding: 18px;
+  border-radius: 22px;
+  text-align: center;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* soft gold glow */
+.student-card::before {
+  content: "";
+  position: absolute;
+  inset: -40px;
+  background: radial-gradient(
+    circle at top,
+    rgba(255, 211, 140, 0.25),
+    transparent
+  );
+  z-index: -1;
+}
+
+/* hover effect */
+.student-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+}
+
+/* image */
+.student-card img {
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 10px;
+  border: 5px solid white;
+  box-shadow: 0 0 0 3px #ffe5b8;
+  transition: transform 0.35s ease;
+}
+
+/* image hover effect */
+.student-card:hover img {
+  transform: scale(1.05);
+}
+
+/* name */
+.student-card h4 {
+  font-size: 1.05rem;
+  margin-bottom: 4px;
+}
+
+/* company */
+.student-card p {
+  color: #777;
+  font-size: 0.9rem;
+}
+
+/* swiper arrows if you enable navigation */
+.swiper-button-next,
+.swiper-button-prev {
+  color: #b27f38;
+}
+
+/* pagination dots if you enable */
+.swiper-pagination-bullet-active {
+  background: #b27f38 !important;
+}
+.swiper {
+  background: rgb(255, 255, 255);
+}

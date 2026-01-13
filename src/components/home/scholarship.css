@@ -1,0 +1,125 @@
+.aijet-section {
+  background-image: url("https://www.imsnoida.com/assets/img/scholarship.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  display: flex;
+  width: 100%;
+  height: 70vh;
+  overflow: hidden;
+}
+
+/* Left image block */
+.aijet-image {
+  width: 50%;
+  height: auto;
+  background-color: rgba(255, 253, 253, 0.774);
+  display: flex;
+  align-items: center;
+  justify-content: end;
+}
+.aijet-image img {
+  width: 60%;
+  object-fit: cover;
+}
+/* Right text block */
+.aijet-content {
+  width: 50%;
+  padding: 80px 70px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: rgba(255, 253, 253, 0.774);
+}
+
+.aijet-content h2 {
+  font-size: 42px;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.aijet-content p {
+  font-size: 18px;
+  line-height: 1.7;
+  margin-bottom: 25px;
+  color: #444;
+}
+
+/* mini highlight cards */
+.aijet-highlights {
+  display: flex;
+  gap: 20px;
+  margin: 25px 0 35px;
+}
+
+.highlight-box {
+  flex: 1;
+  padding: 18px 16px;
+  border-radius: 14px;
+  background: #ffffff23;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.253);
+}
+
+.highlight-box h3 {
+  margin-bottom: 8px;
+}
+
+/* Button */
+.aijet-btn {
+  width: fit-content;
+  padding: 12px 26px;
+  border-radius: 30px;
+  background-color: rgba(255, 253, 253, 0.4);
+  color: rgb(37, 37, 37);
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  transition: all 0.3s ease; /* smooth transition for hover */
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.253);
+}
+
+/* Hover effect */
+.aijet-btn:hover {
+  background: #dbdada; /* slightly lighter black */
+  transform: translateY(-2px); /* subtle lift */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* soft shadow */
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .aijet-section {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .aijet-image,
+  .aijet-content {
+    width: 100%;
+    height: 60vh;
+  }
+
+  .aijet-content {
+    height: auto;
+  }
+
+  .aijet-highlights {
+    flex-direction: column;
+  }
+}
+
+.aijet-bottom-btn {
+  margin-top: 20px;
+  padding: 14px 34px;
+  border-radius: 40px;
+  background: linear-gradient(135deg, #000000, #333333);
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  transition: transform 0.2s ease;
+}
+
+.aijet-bottom-btn:hover {
+  transform: translateY(-2px);
+}
